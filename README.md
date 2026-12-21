@@ -13,8 +13,7 @@ a complete analysis pipeline:
 - **Noise Cleaner** — removes hum, rumble, and background noise through frequency-domain 
   filtering (FFT → filter → inverse FFT with overlap-add)
 - **Amplifier / Reverse Amplification** — boosts quiet recordings with a soft limiter, 
-  and can safely undo that gain afterward
-
+  and can safely undo that gain afterward.
 The entire pipeline runs client-side in the browser, with no server or external 
 processing involved. The project grew out of a broader investigation into the Fourier 
 analysis of musical instrument harmonics, aiming to connect the underlying mathematics 
